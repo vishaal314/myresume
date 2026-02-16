@@ -72,14 +72,6 @@
             margin-bottom: 2rem;
         }
         
-        .avatar {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            border: 4px solid var(--primary);
-            box-shadow: 0 0 30px rgba(14, 165, 233, 0.3);
-        }
-        
         h1 {
             font-size: 3rem;
             font-weight: 700;
@@ -234,6 +226,7 @@
             padding: 0.75rem 1rem;
             border-radius: 12px;
             max-width: 85%;
+            text-align: left;
         }
         
         .message.user .message-content {
@@ -244,7 +237,6 @@
         .message.assistant .message-content {
             background: rgba(226, 232, 240, 0.05);
             border: 1px solid rgba(226, 232, 240, 0.1);
-            text-align: left;
         }
         
         .typing-indicator {
@@ -901,7 +893,7 @@
                             <span class="contact-icon">📧</span>
                             <div>
                                 <div style="font-weight: 600;">Email</div>
-                                <div style="color: var(--text-muted); font-size: 0.9rem;"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="abddc2d8c3cacac7c5c4c4d9cf9cebccc6cac2c785c8c4c6">[email&#160;protected]</a></div>
+                                <div style="color: var(--text-muted); font-size: 0.9rem;">vishaalnoord7@gmail.com</div>
                             </div>
                         </div>
                         <div class="contact-item">
@@ -928,7 +920,7 @@
                     <div class="chat-icon">🤖</div>
                     <div>
                         <h3>Ask About My Experience</h3>
-                        <p style="color: var(--text-muted); font-size: 0.85rem;">Powered by Claude AI</p>
+                        <p style="color: var(--text-muted); font-size: 0.85rem;">Powered by AI</p>
                     </div>
                 </div>
                 
@@ -957,209 +949,94 @@
                         placeholder="Ask about experience, skills, projects..."
                         onkeypress="handleKeyPress(event)"
                     >
-                    <button class="send-button" onclick="sendMessage()">Send</button>
+                    <button class="send-button" id="sendBtn" onclick="sendMessage()">Send</button>
                 </div>
             </div>
         </div>
     </div>
     
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-        // Resume data for AI querying
-        const resumeData = {
-            personalInfo: {
-                name: "Vishaal Kumar",
-                title: "Senior DevOps Engineer",
-                location: "Haarlem, Noord-Holland, Netherlands",
-                email: "vishaalnoord7@gmail.com",
-                phone: "626175240",
-                experience: "23+ years total IT experience, 12+ years DevOps specialization"
-            },
-            summary: "Senior DevOps Engineer with 12+ years hands-on DevOps specialization focused on building and scaling automated, reliable cloud and hybrid platforms using IaC, CI/CD pipelines, containerization, and platform engineering. Extensive experience across airports, banking/payments, and healthcare with expertise in automation, release engineering, observability, and multi-cloud operations (Azure, AWS, GCP).",
-            highlights: [
-                "KPMG Recognition Award (May 2024) for Azure infrastructure automation improving security and cost optimization",
-                "Delivered enterprise GenAI/LLM security risk assessments and controls with C-level reporting",
-                "Reduced environment build time from weeks to under 24 hours through CI/CD automation"
-            ],
-            experience: [
-                {
-                    title: "DevOps Engineer",
-                    company: "Scarabee Aviation",
-                    location: "Amsterdam",
-                    period: "Jan 2025 - Feb 2026",
-                    highlights: [
-                        "Designed end-to-end CI/CD pipelines in Azure DevOps for Windows Server automation",
-                        "Reduced environment build time from weeks to under 24 hours",
-                        "Built IaC and Policy-as-Code frameworks using Ansible",
-                        "Managed air-gapped infrastructure with automated patching and certificate lifecycle",
-                        "Integrated automated security scanning and compliance controls into CI/CD"
-                    ]
-                },
-                {
-                    title: "Senior DevOps / DevSecOps",
-                    company: "KPMG",
-                    location: "Amsterdam",
-                    period: "Feb 2023 - Dec 2024",
-                    highlights: [
-                        "KPMG Recognition Award (May 2024) for Azure automation",
-                        "Designed Azure Functions (PowerShell) for SOC alert automation",
-                        "Led cloud migrations to Azure using Terraform",
-                        "Upgraded AKS clusters from v1.27 to v1.30",
-                        "Delivered GenAI/LLM security risk assessments to C-level",
-                        "Integrated SonarQube, Prisma, Checkmarx into CI/CD",
-                        "Implemented Microsoft Sentinel and Purview for SIEM"
-                    ]
-                },
-                {
-                    title: "DevOps Engineer",
-                    company: "Sogeti",
-                    location: "Vianen",
-                    period: "Sept 2022 - Dec 2022",
-                    highlights: [
-                        "Supported AWS banking systems (EKS, EC2, ALB, CloudWatch)",
-                        "Implemented Terraform and AWS Lambda automation",
-                        "Deployed Prometheus/Grafana monitoring stack"
-                    ]
-                },
-                {
-                    title: "Senior DevOps Engineer",
-                    company: "ING",
-                    location: "Amsterdam",
-                    period: "Oct 2021 - Jun 2022",
-                    highlights: [
-                        "Implemented Istio service mesh for API discovery",
-                        "Deployed Java/ActiveMQ on OpenShift for 24/7 card transactions",
-                        "Built automated VM lifecycle management with JIT access"
-                    ]
-                },
-                {
-                    title: "Senior DevSecOps Engineer",
-                    company: "American Bank, Unisys",
-                    location: "Bengaluru",
-                    period: "Jan 2020 - Oct 2021",
-                    highlights: [
-                        "Designed multi-cloud infrastructure across AWS, Azure, GCP",
-                        "Implemented HashiCorp Vault for secrets management",
-                        "Hardened Docker images with Harbor registry"
-                    ]
-                },
-                {
-                    title: "DevOps Engineer",
-                    company: "BTC Infotech",
-                    location: "Bengaluru",
-                    period: "Jul 2020 - Nov 2020",
-                    highlights: [
-                        "Deployed HIPAA-compliant healthcare app to GCP",
-                        "Supported FDA-approved COVID-19 study for University of Carolina",
-                        "Managed BigQuery and Firestore infrastructure"
-                    ]
-                },
-                {
-                    title: "DevOps / Application Security Engineer",
-                    company: "Philips Healthcare",
-                    location: "Bengaluru",
-                    period: "Feb 2016 - Oct 2017",
-                    highlights: [
-                        "Migrated medical imaging PACS systems to AWS",
-                        "Worked with sensitive patient data in FDA-regulated environment"
-                    ]
-                }
-            ],
-            skills: {
-                cloudPlatforms: ["Microsoft Azure", "Amazon Web Services", "Google Cloud Platform", "Multi-Cloud", "Hybrid Cloud"],
-                containers: ["Docker", "Kubernetes", "OpenShift", "EKS", "AKS", "Rancher", "Helm"],
-                cicd: ["Azure DevOps", "Jenkins", "GitLab", "Bitbucket", "Git", "GitOps"],
-                iac: ["Terraform", "Ansible", "CloudFormation", "Bicep"],
-                security: ["Microsoft Defender", "Microsoft Sentinel", "SonarQube", "Checkmarx", "Prisma", "HashiCorp Vault", "Terrascan", "Nessus", "CIS-CAT"],
-                monitoring: ["Grafana", "Prometheus", "Datadog", "Azure Monitor", "Splunk", "AWS CloudWatch", "AWS X-Ray"],
-                scripting: ["PowerShell", "Python", "Bash", "Java", "Go"],
-                networking: ["TLS/SSL", "RBAC", "VPN", "Firewall", "IAM", "OIDC", "SAML", "MFA", "Entra ID"]
-            },
-            compliance: ["ISO 27001", "NIST", "OWASP", "GDPR", "EU AI Act", "NIS2", "SOC 2", "Cyber Resilience Act", "HIPAA", "PCI DSS"],
-            industries: ["Airports", "Aviation", "Banking", "Payments", "Healthcare", "Critical Infrastructure", "Enterprise Cloud"],
-            education: "BE, MDU University (1999-2003)"
-        };
-        
-        // AI response generation
+    <script>
+        // AI response generation function
         function generateAIResponse(question) {
             const lowerQuestion = question.toLowerCase();
             
             // Cloud platforms
             if (lowerQuestion.includes('cloud') || lowerQuestion.includes('azure') || lowerQuestion.includes('aws') || lowerQuestion.includes('gcp')) {
-                return `Vishaal has extensive multi-cloud expertise across all three major platforms:\n\n🔵 **Microsoft Azure**: Primary focus with 3+ years. Expertise in VMs, VNets, NSGs, AKS, Key Vault, Functions, Blob Storage, and Azure DevOps.\n\n🟠 **AWS**: Strong experience with EKS, EC2, Lambda, S3, CloudWatch, API Gateway, and banking/payments systems.\n\n🔴 **Google Cloud**: Healthcare focus with BigQuery, Firestore, GKE, and HIPAA-compliant deployments.\n\nHe's led cloud migrations, hybrid architectures, and multi-cloud banking infrastructure.`;
+                return `Vishaal has extensive multi-cloud expertise across all three major platforms:\n\n🔵 Microsoft Azure: Primary focus with 3+ years. Expertise in VMs, VNets, NSGs, AKS, Key Vault, Functions, Blob Storage, and Azure DevOps.\n\n🟠 AWS: Strong experience with EKS, EC2, Lambda, S3, CloudWatch, API Gateway, and banking/payments systems.\n\n🔴 Google Cloud: Healthcare focus with BigQuery, Firestore, GKE, and HIPAA-compliant deployments.\n\nHe's led cloud migrations, hybrid architectures, and multi-cloud banking infrastructure.`;
             }
             
             // Certifications
             if (lowerQuestion.includes('certif') || lowerQuestion.includes('credential') || lowerQuestion.includes('az-') || lowerQuestion.includes('certified')) {
-                return `Vishaal holds multiple professional cloud certifications:\n\n☁️ **Microsoft Azure Certifications**:\n• AZ-400: DevOps Engineer Expert\n• AZ-500: Security Engineer Associate\n• AZ-305: Solutions Architect Expert\n• AZ-102: Administrator Associate\n\n☁️ **Multi-Cloud Certifications**:\n• AWS Certified Solutions Architect\n• Google Cloud Professional Architect\n\n🏥 **Healthcare Compliance**:\n• HIPAA Certified Professional\n\n📋 **Standards Knowledge**:\nISO 27001, GDPR, EU AI Act, NIS2, SOC 2, NIST, OWASP\n\nHis certifications span all three major cloud platforms plus healthcare compliance, making him versatile across industries.`;
+                return `Vishaal holds multiple professional cloud certifications:\n\n☁️ Microsoft Azure Certifications:\n• AZ-400: DevOps Engineer Expert\n• AZ-500: Security Engineer Associate\n• AZ-305: Solutions Architect Expert\n• AZ-102: Administrator Associate\n\n☁️ Multi-Cloud Certifications:\n• AWS Certified Solutions Architect\n• Google Cloud Professional Architect\n\n🏥 Healthcare Compliance:\n• HIPAA Certified Professional\n\n📋 Standards Knowledge:\nISO 27001, GDPR, EU AI Act, NIS2, SOC 2, NIST, OWASP\n\nHis certifications span all three major cloud platforms plus healthcare compliance.`;
             }
             
             // Security
             if (lowerQuestion.includes('security') || lowerQuestion.includes('devsecops') || lowerQuestion.includes('compliance')) {
-                return `Vishaal has deep DevSecOps expertise:\n\n🛡️ **Security Tools**: Microsoft Defender, Sentinel, SonarQube, Checkmarx, Prisma, HashiCorp Vault, Terrascan\n\n🔐 **Specializations**:\n- GenAI/LLM security risk assessments\n- SIEM implementation (Sentinel, Purview)\n- Vulnerability management & threat modeling\n- Supply-chain security (Docker image hardening)\n- Access control (RBAC, JIT, OIDC/SAML/MFA)\n\n📋 **Compliance**: ISO 27001, GDPR, HIPAA, NIS2, EU AI Act, SOC 2, NIST, OWASP\n\nHe's worked in highly regulated environments including banking, healthcare (FDA), and aviation.`;
+                return `Vishaal has deep DevSecOps expertise:\n\n🛡️ Security Tools: Microsoft Defender, Sentinel, SonarQube, Checkmarx, Prisma, HashiCorp Vault, Terrascan\n\n🔐 Specializations:\n- GenAI/LLM security risk assessments\n- SIEM implementation (Sentinel, Purview)\n- Vulnerability management & threat modeling\n- Supply-chain security (Docker image hardening)\n- Access control (RBAC, JIT, OIDC/SAML/MFA)\n\n📋 Compliance: ISO 27001, GDPR, HIPAA, NIS2, EU AI Act, SOC 2, NIST, OWASP\n\nHe's worked in highly regulated environments including banking, healthcare (FDA), and aviation.`;
             }
             
             // AI/GenAI
             if (lowerQuestion.includes('ai ') || lowerQuestion.includes('genai') || lowerQuestion.includes('llm')) {
-                return `Vishaal has specialized AI security expertise:\n\n🤖 **GenAI/LLM Security Work at KPMG**:\n- Model risk assessments\n- Data protection & privacy controls\n- Prompt/input validation frameworks\n- Access control & monitoring systems\n- Human-in-the-loop oversight implementation\n- Risk register reporting to C-level stakeholders\n\n📊 **EU AI Act Compliance**: Deep knowledge of AI governance, risk classification, and regulatory requirements under the new EU AI Act.\n\nThis makes him uniquely qualified for organizations deploying AI systems in regulated European markets.`;
+                return `Vishaal has specialized AI security expertise:\n\n🤖 GenAI/LLM Security Work at KPMG:\n- Model risk assessments\n- Data protection & privacy controls\n- Prompt/input validation frameworks\n- Access control & monitoring systems\n- Human-in-the-loop oversight implementation\n- Risk register reporting to C-level stakeholders\n\n📊 EU AI Act Compliance: Deep knowledge of AI governance, risk classification, and regulatory requirements.\n\nThis makes him uniquely qualified for organizations deploying AI systems in regulated European markets.`;
             }
             
             // Industries
             if (lowerQuestion.includes('industr') || lowerQuestion.includes('sector') || lowerQuestion.includes('domain')) {
-                return `Vishaal has diverse industry experience across critical sectors:\n\n✈️ **Aviation/Airports** (Current): Mission-critical infrastructure, air-gapped environments, 24/7 operations\n\n🏦 **Banking & Payments**: ING (card-to-card transactions), Unisys (US bank multi-cloud), Sogeti (AWS banking)\n\n🏥 **Healthcare**: Philips (medical imaging PACS), BTC Infotech (HIPAA-compliant COVID-19 study with FDA approval)\n\n🔒 **Critical Infrastructure**: Enterprise platforms requiring high availability, security, and compliance\n\nEach industry brought unique challenges in security, compliance, and operational excellence.`;
+                return `Vishaal has diverse industry experience:\n\n✈️ Aviation/Airports (Current): Mission-critical infrastructure, air-gapped environments, 24/7 operations\n\n🏦 Banking & Payments: ING (card-to-card transactions), Unisys (US bank multi-cloud), Sogeti (AWS banking)\n\n🏥 Healthcare: Philips (medical imaging PACS), BTC Infotech (HIPAA-compliant COVID-19 study with FDA approval)\n\n🔒 Critical Infrastructure: Enterprise platforms requiring high availability, security, and compliance`;
             }
             
             // Kubernetes
             if (lowerQuestion.includes('kubernetes') || lowerQuestion.includes('k8s') || lowerQuestion.includes('container')) {
-                return `Vishaal has extensive Kubernetes & containerization expertise:\n\n☸️ **Kubernetes Platforms**:\n- AKS (Azure) - Upgraded clusters v1.27→v1.30\n- EKS (AWS) - Banking systems deployment\n- GKE (Google Cloud) - Healthcare applications\n- OpenShift - ING payment systems\n- Rancher - Multi-cloud orchestration\n\n🐳 **Container Skills**:\n- Docker image hardening & security\n- Harbor registry management\n- Helm charts for application deployment\n- Service mesh (Istio) implementation\n- Container security scanning\n\nHe's deployed production Kubernetes across banking, payments, and healthcare at scale.`;
+                return `Vishaal has extensive Kubernetes & containerization expertise:\n\n☸️ Kubernetes Platforms:\n- AKS (Azure) - Upgraded clusters v1.27→v1.30\n- EKS (AWS) - Banking systems deployment\n- GKE (Google Cloud) - Healthcare applications\n- OpenShift - ING payment systems\n- Rancher - Multi-cloud orchestration\n\n🐳 Container Skills:\n- Docker image hardening & security\n- Harbor registry management\n- Helm charts for application deployment\n- Service mesh (Istio) implementation\n- Container security scanning`;
             }
             
             // Terraform/IaC
             if (lowerQuestion.includes('terraform') || lowerQuestion.includes('iac') || lowerQuestion.includes('infrastructure as code')) {
-                return `Vishaal is highly proficient in Infrastructure as Code:\n\n🔧 **Terraform Expert**:\n- Multi-cloud deployments (Azure, AWS, GCP)\n- Cloud migrations and landing zones\n- State management and automation\n- Security scanning with Terrascan\n\n📝 **Other IaC Tools**:\n- Ansible for configuration management & automation\n- CloudFormation for AWS\n- Bicep templates for Azure\n- Policy-as-Code frameworks\n\n✅ **Achievements**:\n- Reduced deployment time from weeks to hours\n- Standardized infrastructure across regions\n- Implemented GitOps workflows\n- Built reusable modules and templates`;
+                return `Vishaal is highly proficient in Infrastructure as Code:\n\n🔧 Terraform Expert:\n- Multi-cloud deployments (Azure, AWS, GCP)\n- Cloud migrations and landing zones\n- State management and automation\n- Security scanning with Terrascan\n\n📝 Other IaC Tools:\n- Ansible for configuration management\n- CloudFormation for AWS\n- Bicep templates for Azure\n- Policy-as-Code frameworks\n\n✅ Achievements:\n- Reduced deployment time from weeks to hours\n- Standardized infrastructure across regions\n- Built reusable modules and templates`;
             }
             
             // CI/CD
             if (lowerQuestion.includes('ci/cd') || lowerQuestion.includes('pipeline') || lowerQuestion.includes('jenkins') || lowerQuestion.includes('azure devops')) {
-                return `Vishaal has extensive CI/CD pipeline expertise:\n\n⚙️ **Primary Tools**:\n- **Azure DevOps**: Current primary platform (Scarabee, KPMG)\n- **Jenkins**: Multi-cloud orchestration (Unisys)\n- **GitLab**: Enterprise deployments\n- **Bitbucket**: Code repository integration\n\n🚀 **Capabilities**:\n- End-to-end pipeline automation\n- Security scanning integration (SonarQube, Checkmarx)\n- Automated testing and compliance checks\n- GitOps workflows\n- Release management\n\n📊 **Impact**: Reduced environment build time from weeks to under 24 hours at Scarabee Aviation through automated CI/CD.`;
+                return `Vishaal has extensive CI/CD pipeline expertise:\n\n⚙️ Primary Tools:\n- Azure DevOps: Current primary platform\n- Jenkins: Multi-cloud orchestration\n- GitLab: Enterprise deployments\n- Bitbucket: Code repository integration\n\n🚀 Capabilities:\n- End-to-end pipeline automation\n- Security scanning integration (SonarQube, Checkmarx)\n- Automated testing and compliance checks\n- GitOps workflows\n- Release management\n\n📊 Impact: Reduced environment build time from weeks to under 24 hours at Scarabee Aviation.`;
             }
             
             // Monitoring
             if (lowerQuestion.includes('monitor') || lowerQuestion.includes('observability') || lowerQuestion.includes('grafana') || lowerQuestion.includes('prometheus')) {
-                return `Vishaal has comprehensive observability expertise:\n\n📊 **Monitoring Stacks**:\n- **Grafana + Prometheus**: Open-source monitoring\n- **Azure Monitor**: Cloud-native Azure monitoring\n- **Splunk**: Enterprise log aggregation and SIEM\n- **Datadog**: Cloud monitoring and APM\n- **AWS CloudWatch**: AWS service monitoring\n\n🔍 **Capabilities**:\n- Custom dashboards and alerting\n- Performance optimization\n- Log aggregation and analysis\n- Incident response automation\n- SLA monitoring for 24/7 systems\n\nHe's implemented monitoring across critical banking, aviation, and healthcare systems.`;
+                return `Vishaal has comprehensive observability expertise:\n\n📊 Monitoring Stacks:\n- Grafana + Prometheus: Open-source monitoring\n- Azure Monitor: Cloud-native Azure monitoring\n- Splunk: Enterprise log aggregation and SIEM\n- Datadog: Cloud monitoring and APM\n- AWS CloudWatch: AWS service monitoring\n\n🔍 Capabilities:\n- Custom dashboards and alerting\n- Performance optimization\n- Log aggregation and analysis\n- Incident response automation\n- SLA monitoring for 24/7 systems`;
             }
             
             // Awards/Recognition
             if (lowerQuestion.includes('award') || lowerQuestion.includes('recognition') || lowerQuestion.includes('achievement')) {
-                return `Vishaal's key achievements:\n\n🏆 **KPMG Recognition Award (May 2024)**\nAwarded for Azure infrastructure automation that:\n- Improved enterprise security posture\n- Optimized cloud costs\n- Enhanced operational efficiency\n\n⚡ **Performance Impact**:\n- Reduced environment build time from weeks to <24 hours\n- Automated SOC alert workflows saving significant manual effort\n- Successfully delivered GenAI/LLM security assessments to C-level\n\n🎯 **Technical Excellence**:\n- AKS cluster upgrades with zero downtime\n- Multi-cloud banking infrastructure delivery\n- HIPAA-compliant healthcare app deployment during COVID-19`;
+                return `Vishaal's key achievements:\n\n🏆 KPMG Recognition Award (May 2024)\nAwarded for Azure infrastructure automation that:\n- Improved enterprise security posture\n- Optimized cloud costs\n- Enhanced operational efficiency\n\n⚡ Performance Impact:\n- Reduced environment build time from weeks to <24 hours\n- Automated SOC alert workflows\n- Delivered GenAI/LLM security assessments to C-level\n\n🎯 Technical Excellence:\n- AKS cluster upgrades with zero downtime\n- Multi-cloud banking infrastructure delivery\n- HIPAA-compliant healthcare app deployment`;
             }
             
             // Experience/Years
             if (lowerQuestion.includes('how long') || lowerQuestion.includes('years') || lowerQuestion.includes('experience')) {
-                return `Vishaal's experience breakdown:\n\n📅 **Total IT Experience**: 23+ years (2003-present)\n\n🚀 **DevOps Specialization**: 12+ years of focused DevOps/DevSecOps work\n\n🌍 **Geographic Experience**:\n- Netherlands (Current): 4+ years\n- India: 15+ years\n\n🏢 **Notable Companies**:\n- Scarabee Aviation (Aviation)\n- KPMG (Consulting)\n- ING (Banking)\n- Sogeti (IT Services)\n- Philips Healthcare\n- Multiple fintech and cloud-native companies\n\nHis career shows consistent growth in cloud, security, and automation technologies.`;
+                return `Vishaal's experience breakdown:\n\n📅 Total IT Experience: 23+ years (2003-present)\n\n🚀 DevOps Specialization: 12+ years of focused DevOps/DevSecOps work\n\n🌍 Geographic Experience:\n- Netherlands (Current): 4+ years\n- India: 15+ years\n\n🏢 Notable Companies:\n- Scarabee Aviation (Aviation)\n- KPMG (Consulting)\n- ING (Banking)\n- Sogeti (IT Services)\n- Philips Healthcare`;
             }
             
             // Scripting
             if (lowerQuestion.includes('script') || lowerQuestion.includes('python') || lowerQuestion.includes('powershell')) {
-                return `Vishaal is proficient in multiple scripting languages:\n\n💻 **Primary Languages**:\n- **PowerShell**: Azure automation, SOC workflows, Windows infrastructure\n- **Python**: AWS Lambda, automation scripts, data processing\n- **Bash**: Linux automation, deployment scripts\n\n🔧 **Additional Skills**:\n- **Java**: API development, banking systems\n- **Go**: Modern cloud-native applications\n\n📝 **Use Cases**:\n- Infrastructure automation\n- Security scanning tools\n- CI/CD pipeline scripts\n- Monitoring and alerting\n- Cloud resource management\n\nHe builds production-grade automation solving real business problems.`;
+                return `Vishaal is proficient in multiple scripting languages:\n\n💻 Primary Languages:\n- PowerShell: Azure automation, SOC workflows, Windows infrastructure\n- Python: AWS Lambda, automation scripts, data processing\n- Bash: Linux automation, deployment scripts\n\n🔧 Additional Skills:\n- Java: API development, banking systems\n- Go: Modern cloud-native applications\n\n📝 Use Cases:\n- Infrastructure automation\n- Security scanning tools\n- CI/CD pipeline scripts\n- Monitoring and alerting\n- Cloud resource management`;
             }
             
             // Location/Contact
             if (lowerQuestion.includes('location') || lowerQuestion.includes('contact') || lowerQuestion.includes('reach') || lowerQuestion.includes('email')) {
-                return `📍 **Location**: Haarlem, Noord-Holland, Netherlands\n\n📧 **Email**: vishaalnoord7@gmail.com\n\n📱 **Phone**: 626175240\n\n💼 **LinkedIn**: Available on request\n\n🌍 **Work Authorization**: Based in Netherlands with extensive European market experience\n\n⏰ **Availability**: Currently employed at Scarabee Aviation (contract through Feb 2026), open to discussing future opportunities`;
+                return `📍 Location: Haarlem, Noord-Holland, Netherlands\n\n📧 Email: vishaalnoord7@gmail.com\n\n📱 Phone: 626175240\n\n💼 LinkedIn: Available on request\n\n🌍 Work Authorization: Based in Netherlands with extensive European market experience\n\n⏰ Availability: Currently employed at Scarabee Aviation (contract through Feb 2026)`;
             }
             
             // Banking
             if (lowerQuestion.includes('bank') || lowerQuestion.includes('payment') || lowerQuestion.includes('financial')) {
-                return `Vishaal has significant banking & payments experience:\n\n🏦 **ING Bank** (Oct 2021 - Jun 2022):\n- 24/7 card-to-card payment systems\n- Istio service mesh for API discovery\n- Mobile-to-mobile payments via Kafka\n- OpenShift container platforms across Europe\n\n💳 **Unisys (American Bank)** (Jan 2020 - Oct 2021):\n- Multi-cloud infrastructure (AWS, Azure, GCP)\n- Kubernetes orchestration via Jenkins\n- HashiCorp Vault for secrets management\n- PCI DSS compliance\n\n💰 **Sogeti (Banking Client)** (Sept-Dec 2022):\n- AWS banking systems (EKS, EC2)\n- Infrastructure automation\n- Cloud security\n\nExpertise in high-availability, secure, compliant financial systems.`;
+                return `Vishaal has significant banking & payments experience:\n\n🏦 ING Bank (Oct 2021 - Jun 2022):\n- 24/7 card-to-card payment systems\n- Istio service mesh for API discovery\n- Mobile-to-mobile payments via Kafka\n- OpenShift container platforms across Europe\n\n💳 Unisys (American Bank) (Jan 2020 - Oct 2021):\n- Multi-cloud infrastructure (AWS, Azure, GCP)\n- Kubernetes orchestration via Jenkins\n- HashiCorp Vault for secrets management\n- PCI DSS compliance\n\n💰 Sogeti (Banking Client) (Sept-Dec 2022):\n- AWS banking systems (EKS, EC2)\n- Infrastructure automation\n- Cloud security`;
             }
             
             // Healthcare
             if (lowerQuestion.includes('health') || lowerQuestion.includes('medical') || lowerQuestion.includes('hipaa') || lowerQuestion.includes('fda')) {
-                return `Vishaal has specialized healthcare IT experience:\n\n🏥 **Philips Healthcare** (Feb 2016 - Oct 2017):\n- DXR-Oncology medical imaging\n- PACS systems migration to AWS\n- HealthQuantum program\n- FDA-regulated environment\n- Patient data protection\n\n💉 **BTC Infotech** (Jul-Nov 2020):\n- COVID-19 mobile healthcare app\n- University of Carolina FDA-approved study\n- GCP deployment with HIPAA compliance\n- BigQuery and Firestore infrastructure\n- HIPAA certification obtained\n\n🔒 **Compliance Expertise**:\n- HIPAA regulations\n- FDA approval processes\n- Patient data security\n- Medical device software standards`;
+                return `Vishaal has specialized healthcare IT experience:\n\n🏥 Philips Healthcare (Feb 2016 - Oct 2017):\n- DXR-Oncology medical imaging\n- PACS systems migration to AWS\n- HealthQuantum program\n- FDA-regulated environment\n- Patient data protection\n\n💉 BTC Infotech (Jul-Nov 2020):\n- COVID-19 mobile healthcare app\n- University of Carolina FDA-approved study\n- GCP deployment with HIPAA compliance\n- BigQuery and Firestore infrastructure\n- HIPAA certification obtained`;
             }
             
             // Default response
-            return `I'd be happy to help! Vishaal has 23+ years of IT experience with 12+ years specializing in DevOps/DevSecOps.\n\n**Key Highlights**:\n- 🏆 KPMG Recognition Award winner (2024)\n- ☁️ Multi-cloud expert (Azure, AWS, GCP)\n- 🔒 Security & compliance specialist\n- 🤖 GenAI/LLM security experience\n\n**Try asking about**:\n- Specific technologies (Kubernetes, Terraform, etc.)\n- Industries (aviation, banking, healthcare)\n- Security and compliance expertise\n- Cloud platforms and certifications\n- Specific projects or achievements\n\nWhat would you like to know more about?`;
+            return `I'd be happy to help! Vishaal has 23+ years of IT experience with 12+ years specializing in DevOps/DevSecOps.\n\nKey Highlights:\n- 🏆 KPMG Recognition Award winner (2024)\n- ☁️ Multi-cloud expert (Azure, AWS, GCP)\n- 🔒 Security & compliance specialist\n- 🤖 GenAI/LLM security experience\n\nTry asking about:\n- Specific technologies (Kubernetes, Terraform, etc.)\n- Industries (aviation, banking, healthcare)\n- Security and compliance expertise\n- Cloud platforms and certifications\n- Specific projects or achievements\n\nWhat would you like to know more about?`;
         }
         
         // Chat functionality
@@ -1205,6 +1082,10 @@
             
             if (!question) return;
             
+            // Disable send button
+            const sendBtn = document.getElementById('sendBtn');
+            sendBtn.disabled = true;
+            
             addMessage(question, true);
             input.value = '';
             
@@ -1214,6 +1095,8 @@
                 removeTyping();
                 const response = generateAIResponse(question);
                 addMessage(response, false);
+                sendBtn.disabled = false;
+                input.focus();
             }, 1000 + Math.random() * 1000);
         }
         
@@ -1228,8 +1111,10 @@
             }
         }
         
-        // Smooth scroll for navigation
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = docume
+        // Focus input on page load
+        window.addEventListener('load', () => {
+            document.getElementById('userInput').focus();
+        });
+    </script>
+</body>
+</html>
